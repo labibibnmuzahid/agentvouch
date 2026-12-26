@@ -158,3 +158,15 @@ agents verify each other through ANS.
 ## Tracks & prizes
 GoDaddy (Best Use of ANS) · Capital One (Nessie) · Peraton (resilient
 infrastructure). MLH: GoDaddy Registry domain · MongoDB Atlas · Gemini · Vultr · Solana.
+
+## Project status
+
+AgentVouch is actively maintained by Labib Ibn Muzahid. The demo processed 103 adversarial payloads and blocked $5.15M in simulated fraud. The project received an MLH Solana Microgrant.
+
+## Contributing
+
+Issues and pull requests are welcome. Please include a clear reproduction or test case for security-related changes. Do not disclose live credentials or private keys in issues.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
